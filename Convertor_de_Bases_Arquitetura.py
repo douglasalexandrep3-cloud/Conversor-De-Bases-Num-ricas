@@ -4,7 +4,7 @@ PREFIXOS = {2: "0B", 10: "", 16: "0X"}
 
 
 def para_decimal(texto: str, base: int) -> int:
-    """Converte um número escrito em 'base' para decimal (método posicional)."""
+    """Converte um número escrito em 'base' para decimal"""
     texto = texto.strip().upper()
     if texto == "":
         raise ValueError("Entrada vazia.")
